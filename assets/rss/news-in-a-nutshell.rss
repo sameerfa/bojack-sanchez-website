@@ -25,7 +25,26 @@
     </image>
     <atom:link href="https://f003.backblazeb2.com/file/bojack-sanchez-podcasts/news-in-a-nutshell.rss" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+      <title>
+        <![CDATA[Trump Pressures Fed, Moldova Drone Incident, and US Chip Export Controls]]>
+      </title>
+      <description>
+        <![CDATA[Today, we delve into key stories shaping global dynamics. President Trump's pressure on the Federal Reserve to cut rates amidst a housing market slump raises significant economic concerns. In Moldova, drone debris signals escalating tensions stemming from the conflict in Ukraine. Meanwhile, Ukrainian President Zelenskyy urges the U.S. for continued support against potential aid cuts. We also explore ASML's warnings on U.S. export controls affecting the semiconductor industry and OpenAI's recent findings on AI model behavior that raise ethical implications. Tune in for deep insights and analysis on these interconnected issues. - https://bojacksanchez.com/news-in-a-nutshell/trump-pressures-fed-moldova-drone-incident-and-us-chip-export-controls]]>
+      </description>
+      <link>https://bojacksanchez.com/</link>
+      <pubDate>Wed, 09 Dec 2026 18:11:58 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-09T18-11-39-news-in-a-nutshell-podcast</guid>
+      <enclosure url="https://op3.dev/e/f003.backblazeb2.com/file/bojack-sanchez-podcasts/news-in-a-nutshell/2026-12-09T18-11-39/podcast.mp3" length="5219729" type="audio/mpeg"/>
+      <itunes:summary>
+        <![CDATA[Today, we delve into key stories shaping global dynamics. President Trump's pressure on the Federal Reserve to cut rates amidst a housing market slump raises significant economic concerns. In Moldova, drone debris signals escalating tensions stemming from the conflict in Ukraine. Meanwhile, Ukrainian President Zelenskyy urges the U.S. for continued support against potential aid cuts. We also explore ASML's warnings on U.S. export controls affecting the semiconductor industry and OpenAI's recent findings on AI model behavior that raise ethical implications. Tune in for deep insights and analysis on these interconnected issues. - https://bojacksanchez.com/news-in-a-nutshell/trump-pressures-fed-moldova-drone-incident-and-us-chip-export-controls]]>
+      </itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:05:26</itunes:duration>
+      <itunes:image href="https://f003.backblazeb2.com/file/bojack-sanchez-podcasts/news-in-a-nutshell/news-in-a-nutshell.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>
         <![CDATA[US Semiconductor Export Controls & NVIDIA's Tensions with China]]>
       </title>
