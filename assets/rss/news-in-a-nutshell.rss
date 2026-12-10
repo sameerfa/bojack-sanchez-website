@@ -25,7 +25,26 @@
     </image>
     <atom:link href="https://f003.backblazeb2.com/file/bojack-sanchez-podcasts/news-in-a-nutshell.rss" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+      <title>
+        <![CDATA[China's Tech Challenges, Nvidia's Scrutiny, and Germany's Political Shift]]>
+      </title>
+      <description>
+        <![CDATA[This episode explores the complex interplay of technology, politics, and innovation. We'll look at how U.S. restrictions on technology could backfire on China, the rise of the far-right AFD in Germany, Nvidia's legal challenges over export control violations, and exciting advancements in energy storage technology. Tune in for unique insights and what these developments mean for the future of tech, politics, and construction. - https://bojacksanchez.com/news-in-a-nutshell/china-s-tech-challenges-nvidia-s-scrutiny-and-germany-s-political-shift]]>
+      </description>
+      <link>https://bojacksanchez.com/</link>
+      <pubDate>Thu, 10 Dec 2026 19:49:38 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-10T19-49-10-news-in-a-nutshell-podcast</guid>
+      <enclosure url="https://op3.dev/e/f003.backblazeb2.com/file/bojack-sanchez-podcasts/news-in-a-nutshell/2026-12-10T19-49-10/podcast.mp3" length="4625094" type="audio/mpeg"/>
+      <itunes:summary>
+        <![CDATA[This episode explores the complex interplay of technology, politics, and innovation. We'll look at how U.S. restrictions on technology could backfire on China, the rise of the far-right AFD in Germany, Nvidia's legal challenges over export control violations, and exciting advancements in energy storage technology. Tune in for unique insights and what these developments mean for the future of tech, politics, and construction. - https://bojacksanchez.com/news-in-a-nutshell/china-s-tech-challenges-nvidia-s-scrutiny-and-germany-s-political-shift]]>
+      </itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:04:49</itunes:duration>
+      <itunes:image href="https://f003.backblazeb2.com/file/bojack-sanchez-podcasts/news-in-a-nutshell/news-in-a-nutshell.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>
         <![CDATA[Trump Pressures Fed, Moldova Drone Incident, and US Chip Export Controls]]>
       </title>
