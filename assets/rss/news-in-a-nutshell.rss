@@ -25,7 +25,26 @@
     </image>
     <atom:link href="https://f003.backblazeb2.com/file/bojack-sanchez-podcasts/news-in-a-nutshell.rss" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+      <title>
+        <![CDATA[China's Trade Surplus & UNICEF's Humanitarian Appeal]]>
+      </title>
+      <description>
+        <![CDATA[In this episode, we explore China's astronomical trade surplus and the implications for global economics, UNICEF's $7.63 billion appeal for children in need, U.S. political dynamics affecting semiconductor exports, the latest Bitcoin fluctuations, and Nvidia's commitment to security in tech exports. Gain insights into how these interconnected stories shape the global landscape and what actions may be needed moving forward. - https://bojacksanchez.com/news-in-a-nutshell/china-s-trade-surplus-unicef-s-humanitarian-appeal]]>
+      </description>
+      <link>https://bojacksanchez.com/</link>
+      <pubDate>Fri, 11 Dec 2026 20:57:18 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-11T20-56-59-news-in-a-nutshell-podcast</guid>
+      <enclosure url="https://op3.dev/e/f003.backblazeb2.com/file/bojack-sanchez-podcasts/news-in-a-nutshell/2026-12-11T20-56-59/podcast.mp3" length="5361178" type="audio/mpeg"/>
+      <itunes:summary>
+        <![CDATA[In this episode, we explore China's astronomical trade surplus and the implications for global economics, UNICEF's $7.63 billion appeal for children in need, U.S. political dynamics affecting semiconductor exports, the latest Bitcoin fluctuations, and Nvidia's commitment to security in tech exports. Gain insights into how these interconnected stories shape the global landscape and what actions may be needed moving forward. - https://bojacksanchez.com/news-in-a-nutshell/china-s-trade-surplus-unicef-s-humanitarian-appeal]]>
+      </itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:05:35</itunes:duration>
+      <itunes:image href="https://f003.backblazeb2.com/file/bojack-sanchez-podcasts/news-in-a-nutshell/news-in-a-nutshell.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>
         <![CDATA[China's Tech Challenges, Nvidia's Scrutiny, and Germany's Political Shift]]>
       </title>
