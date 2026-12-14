@@ -25,7 +25,26 @@
     </image>
     <atom:link href="https://f003.backblazeb2.com/file/bojack-sanchez-podcasts/kurz-und-klar.rss" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+      <title>
+        <![CDATA[EU-Sanktionen gegen Russland & Hackerangriff in Berlin]]>
+      </title>
+      <description>
+        <![CDATA[Die EU hat neue Sanktionen gegen Russland und den Iran beschlossen. Diese Maßnahmen sollen Russland im Ukraine-Konflikt treffen. Zudem gab es einen Hackerangriff auf den Berliner Senat, der mehr Menschen betrifft als gedacht. Cyberangriffe werden immer mehr zur Gefahr. Ein Bericht zeigt, dass Klimaanlagen in Zukunft den größten Stromverbrauch haben werden. Diese Themen und ihre Folgen werden heute einfach erklärt. - https://bojacksanchez.com/kurz-und-klar/eu-sanktionen-gegen-russland-hackerangriff-in-berlin]]>
+      </description>
+      <link>https://bojacksanchez.com/</link>
+      <pubDate>Mon, 14 Dec 2026 20:53:22 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-14T20-53-14-kurz-und-klar-podcast</guid>
+      <enclosure url="https://op3.dev/e/f003.backblazeb2.com/file/bojack-sanchez-podcasts/kurz-und-klar/2026-12-14T20-53-14/podcastDE.mp3" length="2068365" type="audio/mpeg"/>
+      <itunes:summary>
+        <![CDATA[Die EU hat neue Sanktionen gegen Russland und den Iran beschlossen. Diese Maßnahmen sollen Russland im Ukraine-Konflikt treffen. Zudem gab es einen Hackerangriff auf den Berliner Senat, der mehr Menschen betrifft als gedacht. Cyberangriffe werden immer mehr zur Gefahr. Ein Bericht zeigt, dass Klimaanlagen in Zukunft den größten Stromverbrauch haben werden. Diese Themen und ihre Folgen werden heute einfach erklärt. - https://bojacksanchez.com/kurz-und-klar/eu-sanktionen-gegen-russland-hackerangriff-in-berlin]]>
+      </itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:02:09</itunes:duration>
+      <itunes:image href="https://f003.backblazeb2.com/file/bojack-sanchez-podcasts/kurz-und-klar/kurz-und-klar.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>
         <![CDATA[Hackerangriff auf Berlin & EU-Entscheidung über Emissionshandel]]>
       </title>
