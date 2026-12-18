@@ -25,7 +25,26 @@
     </image>
     <atom:link href="https://f003.backblazeb2.com/file/bojack-sanchez-podcasts/news-in-a-nutshell.rss" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+      <title>
+        <![CDATA[Sudan Conflict, Ukraine War Escalation & Huawei AI Chip Strategy]]>
+      </title>
+      <description>
+        <![CDATA[In this episode, we explore the deadliest global conflict in Sudan and the escalating Ukraine-Russia war, including recent attacks and tragic civilian casualties. We also discuss the economic struggles facing the nuclear industry, particularly NuScale Power, and Huawei's ambitious plans to double AI chip shipments amid U.S. restrictions. Additionally, discover how Google’s DeepMind is innovating healthcare data privacy with EmbeddingGemma. Tune in for insights on the implications of these stories for global stability and technology's role in our future. - https://bojacksanchez.com/news-in-a-nutshell/sudan-conflict-ukraine-war-escalation-huawei-ai-chip-strategy]]>
+      </description>
+      <link>https://bojacksanchez.com/</link>
+      <pubDate>Fri, 18 Dec 2026 10:52:38 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-18T10-52-20-news-in-a-nutshell-podcast</guid>
+      <enclosure url="https://op3.dev/e/f003.backblazeb2.com/file/bojack-sanchez-podcasts/news-in-a-nutshell/2026-12-18T10-52-20/podcast.mp3" length="5136312" type="audio/mpeg"/>
+      <itunes:summary>
+        <![CDATA[In this episode, we explore the deadliest global conflict in Sudan and the escalating Ukraine-Russia war, including recent attacks and tragic civilian casualties. We also discuss the economic struggles facing the nuclear industry, particularly NuScale Power, and Huawei's ambitious plans to double AI chip shipments amid U.S. restrictions. Additionally, discover how Google’s DeepMind is innovating healthcare data privacy with EmbeddingGemma. Tune in for insights on the implications of these stories for global stability and technology's role in our future. - https://bojacksanchez.com/news-in-a-nutshell/sudan-conflict-ukraine-war-escalation-huawei-ai-chip-strategy]]>
+      </itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:05:20</itunes:duration>
+      <itunes:image href="https://f003.backblazeb2.com/file/bojack-sanchez-podcasts/news-in-a-nutshell/news-in-a-nutshell.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>
         <![CDATA[G20 Summit Insights & Ukraine Military Support Updates]]>
       </title>
